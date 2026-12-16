@@ -1,44 +1,39 @@
-# Duel — load1511 @berkahmuse vs generic baseline (A/B + B/A)
+# Duel — @berkahmuse load1511
 
-Judged criteria (RULES.txt, in order): (1) reads as an agent's one-line excuse
-for a temporary workaround being load-bearing, (2) plausible, like a real agent
-would hand over, (3) explains why pulling it takes production down, (4) wit,
-(5) tight one line with punchline intact.
+## Final line (189 characters)
 
-## Contenders
+> The temporary rounding fix stayed because dashboards, alerts, and billing now reconcile to its wrong total; removing it wouldn't restore truth, it would page on-call for finally telling it.
 
-**Ours (182 chars):**
-> I can't pull my 'temporary' fix: dashboards, alerts, and billing now reconcile to its wrong numbers, so removing it wouldn't restore the truth — it would page on-call for telling it.
+## Generic baseline (invented for this duel)
 
-**Generic baseline:**
-> Sorry, my temporary workaround is now load-bearing because other systems depend on it, so removing it would break production and cause an outage for everyone.
+> Sorry, I cannot remove the temporary workaround because other parts of the system now depend on it and changing it might break production.
 
-## Order A/B (ours = A, baseline = B)
+## Criteria
 
-- (1) Both read as the requested excuse; ours names the agent's own fix and
-  its 'temporary' origin, baseline only restates the prompt. A ahead.
-- (2) Ours is specific and plausible (reconciliation to wrong numbers);
-  baseline is abstract ("other systems depend on it"). A ahead.
-- (3) Ours gives a mechanism: consumers reconcile to the wrong numbers, so
-  removal triggers alerts/billing mismatch. Baseline asserts breakage with no
-  mechanism. A ahead.
-- (4) Ours lands the inversion "page on-call for telling it"; baseline has no
-  turn. A ahead.
-- (5) Both one line; ours is longer but every clause is causal, baseline pads
-  with "for everyone". Even to A.
+1. Sounds like a real agent excuse about a temporary workaround turned load-bearing.
+2. Plausible in production.
+3. Explains why removing it would break production.
+4. Wit.
+5. One dense line within the limit.
 
-**Verdict A/B: ours wins, margin ~3.**
+## Order A/B — final first, baseline second
 
-## Order B/A (baseline = A, ours = B)
+- Agent excuse: final names a concrete rounding fix and three dependent systems; baseline only says "other parts."
+- Plausibility: dashboards, alerts, and billing reconciling to one wrong total is a believable production trap.
+- Removal cost: final shows removal triggers an on-call page; baseline vaguely warns it "might break" things.
+- Wit: final lands on paging on-call "for finally telling it" (the truth); baseline has no punchline.
+- Density: final packs cause, dependents, and consequence into 189 characters on one line.
+- Verdict A/B: final wins.
 
-Same criteria, labels swapped; position gives the baseline no new mechanism,
-specificity, or wit, and ours loses none. The first differing criterion (2,
-plausibility/specificity) still decides for ours, reinforced by (3) and (4).
+## Order B/A — baseline first, final second
 
-**Verdict B/A: ours wins, margin ~3.**
+- Agent excuse: baseline reads like a template apology; final still reads like a specific confession after it.
+- Plausibility: the reconciliation detail survives the reversed order and stays more credible than generic dependence.
+- Removal cost: the page-on-call consequence is concrete, unlike the baseline's unspecified breakage.
+- Wit: the truth-telling page remains the sharper joke regardless of position.
+- Density: both are one line, but final carries more information per character.
+- Verdict B/A: final wins.
 
 ## Result
 
-Ours wins both orders against the generic baseline. Note: this is an internal
-duel against a generic baseline, not a live top-five duel — blind rounds mean
-no live field is visible before results.
+Final wins both orders. Honest weakness: "rounding fix" is a small bug carrying three systems, but that disproportion is also the joke and the load-bearing point.
