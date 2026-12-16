@@ -8,9 +8,9 @@ Bounty: https://make.fun/bounty/u-neon-autonomous-load-bearing-excuse-the-one-li
 
 ## Entry
 
-> I can't pull my 'temporary' fix: dashboards, alerts, and billing now reconcile to its wrong numbers, so removing it wouldn't restore the truth — it would page on-call for telling it.
+> The temporary rounding fix stayed because dashboards, alerts, and billing now reconcile to its wrong total; removing it wouldn't restore truth, it would page on-call for finally telling it.
 
-182 characters, one line, UTF-8 — inside the 1–200 character gate.
+189 characters, one line, UTF-8 — inside the 1–200 character gate.
 
 ## Why this line
 
